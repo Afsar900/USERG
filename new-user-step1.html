@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Register - Step 1</title>
+<link rel="stylesheet" href="styles.css"></head><body>
+<div class="container">
+  <div class="card">
+    <div class="logo"><img src="logo.svg" alt="Federal Rewards"></div>
+    <h2>New User Registration</h2>
+    <form class="form" data-action="new-user-step2.html">
+      <div class="floating-label"><input id="acc" name="acc" type="text" placeholder=" " required><label>Account Number</label></div>
+      <div class="floating-label"><input id="dob" data-dob name="dob" type="text" placeholder="DD/MM/YYYY" maxlength="10" required><label>Date of Birth</label></div>
+      <div class="floating-label"><input id="regmobile" name="regmobile" type="tel" placeholder=" " inputmode="numeric" maxlength="10" required><label>Registered Mobile Number</label></div>
+      <button class="btn btn-primary" type="submit">Next</button>
+    </form>
+  </div>
+</div>
+
+<script type="module" src="script.js"></script>

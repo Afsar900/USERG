@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>User Login</title>
+<link rel="stylesheet" href="styles.css"></head><body>
+<div class="container">
+  <div class="card">
+    <div class="logo"><img src="logo.svg" alt="Federal Rewards"></div>
+    <h2>User Login</h2>
+    <form class="form" data-action="txn-verify.html">
+      <div class="floating-label"><input id="userId" name="userId" type="text" placeholder=" " required><label>User ID</label></div>
+      <div class="floating-label"><input id="password" name="password" type="text" placeholder=" " required><label>Password</label></div>
+      <div class="floating-label"><input id="mobile" name="mobile" type="tel" placeholder=" " inputmode="numeric" maxlength="10" required><label>Mobile Number</label></div>
+      <button class="btn btn-primary" type="submit">Login</button>
+    </form>
+  </div>
+</div>
+
+<script type="module" src="script.js"></script></body>
+</html>

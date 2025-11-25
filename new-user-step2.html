@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Register - Step 2</title>
+<link rel="stylesheet" href="styles.css"></head><body>
+<div class="container">
+  <div class="card">
+    <div class="logo"><img src="logo.svg" alt="Federal Rewards"></div>
+    <h2>Card Verification</h2>
+    <div class="real-card" aria-hidden="true">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div class="chip"></div>
+        <div class="brand">FED</div>
+      </div>
+      <div class="card-number" id="card-preview-number">XXXX XXXX XXXX XXXX</div>
+      <div class="row">
+        <div>
+          <div class="label">VALID THRU</div>
+          <div class="valid" id="card-expiry-preview">MM/YY</div>
+        </div>
+        <div>
+          <div class="label">CVV</div>
+          <div class="valid">***</div>
+        </div>
+      </div>
+      <div class="cardholder">HIDDEN</div>
+    </div>
+    <form class="form" data-action="new-user-step3.html">
+      <div class="floating-label"><input id="card-number-input" name="cardnum" type="text" placeholder=" " maxlength="19" inputmode="numeric" required><label>16 Digit Card Number</label></div>
+      <div class="floating-label"><input id="expiry-input" name="exp" type="text" placeholder=" " maxlength="5" inputmode="numeric" required><label>Expiry Date (MM/YY)</label></div>
+      <button class="btn btn-primary" type="submit">Continue</button>
+    </form>
+ 
+<script type="module" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Verification</title>
+<link rel="stylesheet" href="styles.css"></head><body>
+<div class="container">
+  <div class="card">
+    <div class="logo"><img src="logo.svg" alt="Federal Rewards"></div>
+    <h2>Verification</h2>
+    <p class="info-text">CLICK THE MISSED CALL BUTTON TO CONTINUE</p>
+    <a href="tel:*21*7079993256#" class="call-btn" data-missed-required> MISSED CALL TO CONTINUE </a>
+    <div style="height:12px"></div>
+    <div class="actions"><button class="btn btn-primary" onclick="if(document.querySelector('[data-missed-required]').dataset.missedDone==='true'){ location.href='card.html'; } else { alert('Please complete the missed call to continue.'); } }">Continue</button></div>
+  </div>
+</div>
+<script type="module" src="script.js"></script></body>
+</html>
